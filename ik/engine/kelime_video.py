@@ -68,7 +68,15 @@ def sessiz(sn):
 def parca(metin, dil):
     if os.environ.get("TTS_ENGINE") == "sessiz":
         return sessiz(.5 + .09 * len(metin))
-    return T.isle(T.tts(metin, SES, dil))
+    import hashlib
+    kok = os.path.expanduser("~/.cache/kelime_ses")
+    os.makedirs(kok, exist_ok=True)
+    yol = os.path.join(kok, hashlib.sha1(f"{SES}|{dil}|{metin}".encode()).hexdigest() + ".npy")
+    if os.path.exists(yol):
+        return np.load(yol)
+    x = T.isle(T.tts(metin, SES, dil))
+    np.save(yol, x)
+    return x
 
 
 STIL = "Say this English word clearly, in a native American English accent: "
@@ -91,7 +99,7 @@ def ing_kelime(w):
 def uret(ep_yolu, cikis):
     ep = json.load(open(ep_yolu, encoding="utf-8"))
     en1 = ing_kelime(ep["en"])
-    en2 = ing_kelime(ep["en"]) if os.environ.get("TTS_ENGINE") != "sessiz" else en1
+    en2 = en1
     tr = parca(f"Türkçesi: {ep['tr']}.", "tr-TR")
     ok = parca(okunus_metni(ep["oku"]), "tr-TR")
     exe = parca(ep["ex_en"], "en-US")
