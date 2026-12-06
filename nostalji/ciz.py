@@ -18,7 +18,7 @@ for k, d in ep["characters"].items():
 paths = {k: fetch(MODEL[k]) for k in ("diffusion", "llm", "vae")}
 best = None
 for n in range(3):
-    seed = ep["seed"] + idx + 1000 * n
+    seed = ep.get(f"seed{idx}", ep["seed"]) + idx + 1000 * n
     yol = os.path.join(out, f"s{idx}_{n}.png")
     t = time.time()
     r = subprocess.run([sd, "--diffusion-model", paths["diffusion"], "--llm", paths["llm"], "--vae", paths["vae"],

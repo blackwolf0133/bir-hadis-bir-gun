@@ -7,13 +7,30 @@
   "BABA": "a kind father in his late thirties with a thick black mustache and a brown sweater vest over a checked shirt"
  },
  "scenes": [
-  {"prompt": "Night, a small modern apartment kitchen-living room, {ADAM} stands alone holding a small paper cone of roasted chestnuts, looking down at it with a nostalgic sad half smile, big window behind him with blue city lights and light snow falling, cool blue night light mixed with a warm lamp."},
-  {"prompt": "Close-up of the hands of {ADAM} opening a small paper cone full of roasted chestnuts with split shells, thin steam rising, dark green hoodie sleeves, cozy dim light, shallow depth of field."},
-  {"prompt": "A cozy 1990s Turkish living room on a snowy winter evening, a black cast-iron wood stove with a long stove pipe in the middle of the room, roasted chestnuts lying on top of the stove, {BABA} sits on a low cushion next to the stove peeling a chestnut, {COCUK} sits beside him on a patterned kilim rug, laughing, an old bulky tube television on a lace-covered stand, lace curtains, snow outside the window, warm orange glow."},
-  {"prompt": "Close warm moment in a 1990s Turkish living room: {BABA} blows on a hot peeled chestnut and hands it to {COCUK}, the boy reaches out with both hands, big happy eyes, the glowing cast-iron wood stove beside them, warm orange light on their faces."},
-  {"prompt": "A 1990s Turkish living room in winter, {ANNE} walks in carrying a round metal tray with small tulip-shaped Turkish tea glasses, {COCUK} sits on the floor cushion eating a chestnut, chestnut shells on a small plate, cast-iron wood stove glowing, window with snow falling outside, cozy warm lamp light."},
-  {"prompt": "Late night in a 1990s Turkish living room, {COCUK} has fallen asleep on an old patterned sofa, {ANNE} gently covers him with a hand-knitted colorful wool blanket, the wood stove glows softly in the dark room, dim orange light, peaceful."},
-  {"prompt": "Night, {ADAM} sits alone at a small table by a big apartment window, holding one roasted chestnut, a gentle small smile, snow falling outside over blue city lights, a single tulip-shaped Turkish tea glass on the table, soft warm lamp."},
-  {"prompt": "Empty small modern apartment table by a dark window at night, a few empty chestnut shells and a paper cone, a half full tulip-shaped Turkish tea glass, snow falling outside over distant city lights, quiet and lonely, soft lamp light, no people."}
- ]
+  {
+   "prompt": "Night, a small modern apartment kitchen-living room, {ADAM} stands alone holding a small paper cone of roasted chestnuts, looking down at it with a nostalgic sad half smile, big window behind him with blue city lights and light snow falling, cool blue night light mixed with a warm lamp."
+  },
+  {
+   "prompt": "Close-up of the hands of {ADAM} opening a small paper cone full of roasted chestnuts with split shells, thin steam rising, dark green hoodie sleeves, cozy dim light, shallow depth of field."
+  },
+  {
+   "prompt": "A cozy 1990s Turkish living room on a snowy winter evening, a black cast-iron wood stove with a long stove pipe in the middle of the room, roasted chestnuts lying on top of the stove, {BABA} sits on a low cushion next to the stove peeling a chestnut, {COCUK} sits beside him on a patterned kilim rug, laughing, an old bulky tube television on a lace-covered stand, lace curtains, snow outside the window, warm orange glow."
+  },
+  {
+   "prompt": "Close warm moment in a 1990s Turkish living room: {BABA} blows on a hot peeled chestnut and hands it to {COCUK}, the boy reaches out with both hands, big happy eyes, the glowing cast-iron wood stove beside them, warm orange light on their faces."
+  },
+  {
+   "prompt": "A 1990s Turkish living room in winter, {ANNE} walks in carrying a round metal tray with small tulip-shaped Turkish tea glasses, {COCUK} sits on the floor cushion eating a chestnut, chestnut shells on a small plate, cast-iron wood stove glowing, window with snow falling outside, cozy warm lamp light."
+  },
+  {
+   "prompt": "Late night in a 1990s Turkish living room, {COCUK} has fallen asleep on an old patterned sofa, {ANNE} gently covers him with a hand-knitted colorful wool blanket, the wood stove glows softly in the dark room, dim orange light, peaceful."
+  },
+  {
+   "prompt": "Night, {ADAM} sits alone at a small table by a big apartment window, holding one roasted chestnut, a gentle small smile, snow falling outside over blue city lights, a single tulip-shaped Turkish tea glass on the table, soft warm lamp."
+  },
+  {
+   "prompt": "Empty small modern apartment table by a dark window at night, a few empty brown chestnut shells and an empty paper cone lying on the wooden table, one small clear glass of red tea on a saucer, snow falling outside over distant city lights, quiet and lonely, soft lamp light, no people, objects are plain objects without faces or eyes."
+  }
+ ],
+ "seed8": 9100
 }

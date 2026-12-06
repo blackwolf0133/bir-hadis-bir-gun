@@ -1,6 +1,10 @@
 name: Nostalji örnek çizim (geçici)
 on:
   workflow_dispatch:
+    inputs:
+      sahneler:
+        description: "JSON liste"
+        default: "[1,2,3,4,5,6,7,8]"
 permissions:
   contents: write
 jobs:
@@ -11,7 +15,7 @@ jobs:
       fail-fast: false
       max-parallel: 8
       matrix:
-        sahne: [1, 2, 3, 4, 5, 6, 7, 8]
+        sahne: ${{ fromJSON(inputs.sahneler) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -40,7 +44,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PYTHONUNBUFFERED: "1"
-        run: python nostalji/ciz.py ${{ matrix.sahne }} ~/sdbin/sd-cli out
+        run: python nostalji/ciz.py ${{ matrix.sahne }} ~/sdbin/sd-cli out && cd out && for f in s*_*.png; do mv "$f" "r${GITHUB_RUN_ID}_$f"; done
       - name: Sürüme ekle
         if: always()
         env:
