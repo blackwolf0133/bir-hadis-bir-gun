@@ -1,0 +1,29 @@
+name: Keçe örnek ses (geçici)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurulum
+        run: |
+          command -v ffmpeg >/dev/null || { curl -fsSL --max-time 240 https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz -o /tmp/ff.tar.xz && tar xJf /tmp/ff.tar.xz -C /tmp && sudo cp /tmp/ffmpeg-master-latest-linux64-gpl/bin/ff* /usr/local/bin/; }
+          pip install numpy
+      - name: Ses üret
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PYTHONUNBUFFERED: "1"
+        run: python kece/ses.py
+      - name: Sürüme koy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete kece-ornek --cleanup-tag -y --repo "${{ github.repository }}" 2>/dev/null || true
+          gh release create kece-ornek out/*.wav --prerelease --title "Keçe örnek ses" --notes "geçici" --repo "${{ github.repository }}"
