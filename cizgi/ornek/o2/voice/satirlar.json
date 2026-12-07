@@ -1,0 +1,13 @@
+{
+ "sesler": {
+  "kaynana": {"voice": "Gacrux", "fx": "oda", "tempo": 1.0},
+  "gelin":   {"voice": "Leda",   "fx": "oda", "tempo": 1.0}
+ },
+ "satirlar": [
+  {"id": "L1", "kim": "kaynana", "metin": "Kızım, karnın sivri çıkmış! Bu çocuk kesin erkek!", "ara": 0.2},
+  {"id": "L2", "kim": "gelin",   "metin": "Anne, doktor ultrasonda kız dedi.", "ara": 0.45},
+  {"id": "L3", "kim": "kaynana", "metin": "Doktor ne anlar! Ben altı çocuk doğurdum!", "ara": 0.4},
+  {"id": "L4", "kim": "gelin",   "metin": "Peki kaç tanesini karnına bakarak bildiniz?", "ara": 0.5},
+  {"id": "L5", "kim": "kaynana", "metin": "Şey... Çay soğumuş, yenileyeyim ben.", "ara": 1.0}
+ ]
+}
