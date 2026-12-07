@@ -80,6 +80,7 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_MODE: ${{ vars.IG_MODE }}
           IG_USERNAME: karismasanolmaz   # hesap kilidi (eski hadis kullanıcı adı değişkenine bakılmaz)
+          IG_KIMLIK: "17841461086053318"   # Instagram kimliği (IG_USER_ID secret boş; hesap adı yine kilitle doğrulanır)
         run: |
           ID="${{ steps.sec.outputs.id }}"
           python daily.py publish "$ID" --video-path "out/${ID}.mp4" \
