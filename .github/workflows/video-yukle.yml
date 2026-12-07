@@ -1,0 +1,25 @@
+# Depodaki hazır bir videoyu (hazir/<id>.mp4) paylaşıma hazır sürüme (hazir-<id>) koyar.
+name: Video yükle
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Bölüm numarası (örn. 001)"
+        required: true
+permissions:
+  contents: write
+jobs:
+  yukle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ID="${{ inputs.id }}"
+          gh release delete "hazir-${ID}" --cleanup-tag -y --repo "${{ github.repository }}" 2>/dev/null || true
+          cp "hazir/${ID}.mp4" "/tmp/${ID}.mp4"
+          gh release create "hazir-${ID}" "/tmp/${ID}.mp4" --prerelease --title "hazir-${ID}" --notes "Paylaşıma hazır: ${ID}" --repo "${{ github.repository }}"
+          gh release list --repo "${{ github.repository }}" --limit 20

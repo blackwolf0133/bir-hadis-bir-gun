@@ -95,8 +95,9 @@ def _wait_container(host, container_id, token, timeout=900):
     raise PublishError(f"Video işleme zaman aşımı. Son durum: {last}")
 
 
-HESAP = os.environ.get("IG_USERNAME", "karismasanolmaz").strip().lstrip("@").lower()
-VARSAYILAN_KIMLIK = os.environ.get("IG_KIMLIK", "17841461086053318")   # eski kimlik; asıl hesap kullanıcı adıyla doğrulanır
+HESAPLAR = {x.strip().lstrip("@").lower() for x in os.environ.get("IG_USERNAME", "").split(",") if x.strip()}
+HESAP = os.environ.get("IG_USERNAME", "").split(",")[0].strip().lstrip("@") or "(IG_USERNAME tanımsız)"
+VARSAYILAN_KIMLIK = os.environ.get("IG_KIMLIK", "")
 
 
 def _kullanici_adi(uid, token, mode):
@@ -106,12 +107,14 @@ def _kullanici_adi(uid, token, mode):
 
 def resolve_user_id(token, mode):
     """Paylaşılacak Instagram hesabının kimliği. Aynı anahtar başka kanallara da erişebildiği için
-    hesap HER ZAMAN kullanıcı adıyla (IG_USERNAME, varsayılan karismasanolmaz) doğrulanır; eşleşmezse paylaşım yapılmaz."""
+    hesap HER ZAMAN kullanıcı adıyla (IG_USERNAME, @nekazanir.tr / @kacsaniyenvar) doğrulanır; eşleşmezse paylaşım yapılmaz."""
+    if not HESAPLAR:
+        raise PublishError("IG_USERNAME (GitHub Variable) tanımlı değil; yanlış hesaba paylaşımı önlemek için hesap adı zorunlu.")
     uid = os.environ.get("IG_USER_ID", "").strip() or VARSAYILAN_KIMLIK
     if uid:
         ad = _kullanici_adi(uid, token, mode)
-        if ad != HESAP:
-            raise PublishError(f"IG_USER_ID başka bir hesaba ait (@{ad}), @{HESAP} değil. Paylaşım durduruldu.")
+        if ad not in HESAPLAR:
+            raise PublishError(f"IG_USER_ID başka bir hesaba ait (@{ad}), {sorted(HESAPLAR)} değil. Paylaşım durduruldu.")
         return uid
     if mode != "instagram":
         g = f"https://graph.facebook.com/{API_VERSION}"
@@ -135,14 +138,14 @@ def resolve_user_id(token, mode):
                 except PublishError:
                     pass
         for h in adaylar:
-            if (h.get("username") or "").lower() == HESAP:
+            if (h.get("username") or "").lower() in HESAPLAR:
                 return h["id"]
         bulunan = ", ".join(sorted({"@" + (h.get("username") or "?") for h in adaylar})) or "hiçbiri"
         raise PublishError(f"@{HESAP} hesabı bu anahtarla bulunamadı (erişilen hesaplar: {bulunan}). "
                            "Hesabı sistem kullanıcısına atayın ya da IG_USER_ID secret'ını ekleyin.")
     me = _request("GET", f"https://graph.instagram.com/{API_VERSION}/me",
                   {"fields": "user_id,username", "access_token": token})
-    if (me.get("username") or "").lower() != HESAP:
+    if (me.get("username") or "").lower() not in HESAPLAR:
         raise PublishError(f"Anahtar @{me.get('username')} hesabına ait, @{HESAP} değil. Paylaşım durduruldu.")
     return str(me.get("user_id") or me["id"])
 
@@ -169,9 +172,32 @@ def _yayinlandi_mi(base, user_id, cid, token, deneme=6):
     return None
 
 
+def search_audio(query=None, audio_type="music", token=None, user_id=None):
+    """Instagram Audio API (Mayıs 2026; yalnız Facebook ile giriş anahtarı): üçüncü taraf kullanımına izinli
+    müzik/orijinal sesleri arar. query yoksa trend sesler döner."""
+    token = token or os.environ["IG_ACCESS_TOKEN"]
+    mode = detect_mode(token)
+    if mode != "facebook":
+        raise PublishError("Instagram ses kütüphanesi yalnız Facebook ile giriş (EAA) anahtarıyla kullanılabilir.")
+    user_id = user_id or resolve_user_id(token, mode)
+    p = {"audio_type": audio_type, "user_id": user_id, "access_token": token}
+    if query:
+        p["search_query"] = query
+    r = _request("GET", f"https://graph.facebook.com/{API_VERSION}/ig_audio", p)
+    if os.environ.get("SES_HAM") == "1":
+        print("HAM:", json.dumps(r, ensure_ascii=False)[:1500], flush=True)
+    if isinstance(r, list):
+        return r
+    for k in ("audio", "data", "audio_assets", "audios", "results"):
+        if isinstance(r.get(k), list):
+            return r[k]
+    return []
+
+
 def publish_reel(video_path=None, video_url=None, caption="", mode=None,
-                 user_id=None, token=None, share_to_feed=True, trial=None, klasik=False):
-    """Reel paylaşır, {"media_id", "permalink"} döndürür."""
+                 user_id=None, token=None, share_to_feed=True, klasik=False, audio=None):
+    """Reel paylaşır, {"media_id", "permalink"} döndürür.
+    audio: {"audio_id": ..., "audio_volume": 0-100, "video_volume": 0-100} -> Instagram kütüphanesinden müzik eklenir."""
     token = token or os.environ["IG_ACCESS_TOKEN"]
     mode = mode or detect_mode(token)
     user_id = user_id or resolve_user_id(token, mode)
@@ -180,8 +206,8 @@ def publish_reel(video_path=None, video_url=None, caption="", mode=None,
 
     params = {"media_type": "REELS", "caption": caption,
               "share_to_feed": "true" if share_to_feed else "false", "access_token": token}
-    if trial:  # Deneme reels: önce sadece takipçi olmayanlara gösterilir; iyi giderse herkese açılır
-        params["trial_params"] = json.dumps({"graduation_strategy": trial})
+    if audio:
+        params["audio_configuration"] = json.dumps(audio)
 
     upload_error = None
     if klasik and video_url:

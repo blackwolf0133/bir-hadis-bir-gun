@@ -1,9 +1,9 @@
-# Hazır olan sıradaki dosyayı Instagram'a Reel olarak paylaşır (her akşam ~21:30; yedek: Claude alarmı 21:26).
+# Hazır olan sıradaki videoyu Instagram'a Reel olarak paylaşır (her gün 17:20; karar saat_kapisi.py, tetikleyen Nabız).
 name: Günlük paylaşım
 
 on:
   schedule:
-    # 14 Kasım: her 15 dk kısa kontrol; saat_kapisi.py vakit geldiyse paylaştırır (kanal/slotlar.txt)
+    # her 15 dk kısa kontrol (yedek); saat_kapisi.py vakit geldiyse paylaştırır (kanal/slotlar.txt)
     - cron: "4,19,34,49 * * * *"
   workflow_dispatch:
     inputs:
@@ -28,6 +28,8 @@ jobs:
       git: ${{ steps.k.outputs.git }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # bekleyen çalışma eski kaydı görmesin (çift paylaşım önlemi)
       - id: k
         env:
           FORCE: ${{ inputs.zorla && '1' || '' }}
@@ -40,6 +42,8 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # bekleyen çalışma eski kaydı görmesin (çift paylaşım önlemi)
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -75,6 +79,7 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_MODE: ${{ vars.IG_MODE }}
+          IG_USERNAME: karismasanolmaz   # hesap kilidi (eski hadis kullanıcı adı değişkenine bakılmaz)
         run: |
           ID="${{ steps.sec.outputs.id }}"
           python daily.py publish "$ID" --video-path "out/${ID}.mp4" \
@@ -82,7 +87,7 @@ jobs:
       - name: Kaydı yaz
         if: steps.sec.outputs.id != ''
         run: |
-          git config user.name "bir-hadis-bir-gun-bot"
+          git config user.name "karismasan-bot"
           git config user.email "bot@users.noreply.github.com"
           git add state/posted.json
           git commit -m "Paylaşıldı: bölüm ${{ steps.sec.outputs.id }}" || echo "değişiklik yok"
@@ -94,4 +99,4 @@ jobs:
         run: |
           ID="${{ steps.sec.outputs.id }}"
           gh release delete "hazir-${ID}" --cleanup-tag -y --repo "${{ github.repository }}" || true
-          gh workflow run hazirla.yml --repo "${{ github.repository }}"
+          echo "yeni video hazırlığı: hazirla.yml (kurulunca)"
