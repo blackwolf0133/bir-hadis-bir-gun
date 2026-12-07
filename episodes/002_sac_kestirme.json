@@ -1,0 +1,63 @@
+{
+ "title": "Hamileyken saç kestirilmez",
+ "baslik": [
+  "KAYNANA VS GELİN",
+  "Hamilelik hurafeleri"
+ ],
+ "caption": "Kaynana: “Hamileyken saç kestirilmez, bebeğin ömründen gider!” 😅\nGelin: “Anne, siz geçen hafta kuaförde ne yaptınız?”\n\nGerçek şu: hamilelikte saç kestirmek bebeğe zarar vermez. Merak ettiğin bir şey varsa doktoruna sor. 🩺\n\nKaynanana gönder 👇",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#hamilelik",
+  "#komik",
+  "#karismasanolmaz"
+ ],
+ "satirlar": [
+  {
+   "kim": "kaynana",
+   "metin": "Kızım, hamileyken saç kestirilmez! Bebeğin ömründen gider!",
+   "duygu": "emin",
+   "ara": 0.2
+  },
+  {
+   "kim": "gelin",
+   "metin": "Anne, saçın bebekle bir bağı yok.",
+   "duygu": "kararli",
+   "tepki": "supheci",
+   "ara": 0.45
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Bak sen! Okumuş kızın lafına!",
+   "duygu": "sinirli",
+   "tepki": "sakin",
+   "ara": 0.4
+  },
+  {
+   "kim": "gelin",
+   "metin": "Siz geçen hafta kuaförde boya yaptırmadınız mı?",
+   "duygu": "kurnaz",
+   "tepki": "saskin",
+   "tepki2": "mahcup",
+   "ara": 0.5
+  },
+  {
+   "kim": "kaynana",
+   "metin": "O başka! Benim ömrüm zaten bol.",
+   "duygu": "mahcup",
+   "tepki": "gulen",
+   "ara": 1.0
+  }
+ ],
+ "son_kart": {
+  "baslik": "GERÇEK ŞU",
+  "satirlar": [
+   "Saç kestirmek hamilelikte",
+   "güvenlidir."
+  ],
+  "alt": "Bebeğe zarar vermez.",
+  "cta": "KAYNANANA GÖNDER"
+ },
+ "sting_satir": 3,
+ "id": "002"
+}

@@ -1,0 +1,63 @@
+{
+ "title": "Canı çekeni yemezse bebek lekeli doğar",
+ "baslik": [
+  "KAYNANA VS GELİN",
+  "Hamilelik hurafeleri"
+ ],
+ "caption": "Kaynana: “Canı çekeni yemezsen bebek lekeli doğar!” 🥒\nGelin: “Gece ikide turşu mu?” 😅\n\nGerçek şu: doğum lekeleri canın çektiği şeyi yememekten olmaz. Dengeli beslen, doktoruna güven. 🩺\n\nKaynanana gönder 👇",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#hamilelik",
+  "#komik",
+  "#karismasanolmaz"
+ ],
+ "satirlar": [
+  {
+   "kim": "kaynana",
+   "metin": "Canın ne çekerse hemen ye kızım! Yoksa bebek lekeli doğar!",
+   "duygu": "emin",
+   "ara": 0.2
+  },
+  {
+   "kim": "gelin",
+   "metin": "Anne, canım turşu çekiyor. Saat gece iki.",
+   "duygu": "kararli",
+   "tepki": "supheci",
+   "ara": 0.45
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Hemen kalk, komşunun kapısını çal!",
+   "duygu": "sinirli",
+   "tepki": "sakin",
+   "ara": 0.4
+  },
+  {
+   "kim": "gelin",
+   "metin": "Doğum lekesi, çekmediğim turşudan olmaz ki.",
+   "duygu": "kurnaz",
+   "tepki": "saskin",
+   "tepki2": "mahcup",
+   "ara": 0.5
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Neyse... Zaten mutfağın üst rafında üç kavanoz sakladım.",
+   "duygu": "mahcup",
+   "tepki": "gulen",
+   "ara": 1.0
+  }
+ ],
+ "son_kart": {
+  "baslik": "GERÇEK ŞU",
+  "satirlar": [
+   "Doğum lekesi canın çektiği",
+   "şeyle ilgili değildir."
+  ],
+  "alt": "Dengeli beslen, doktoruna danış.",
+  "cta": "KAYNANANA GÖNDER"
+ },
+ "sting_satir": 3,
+ "id": "003"
+}

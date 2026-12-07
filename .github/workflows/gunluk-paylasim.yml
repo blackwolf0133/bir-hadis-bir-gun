@@ -99,4 +99,4 @@ jobs:
         run: |
           ID="${{ steps.sec.outputs.id }}"
           gh release delete "hazir-${ID}" --cleanup-tag -y --repo "${{ github.repository }}" || true
-          echo "yeni video hazırlığı: hazirla.yml (kurulunca)"
+          gh workflow run hazirla.yml --repo "${{ github.repository }}"

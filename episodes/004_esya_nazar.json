@@ -1,0 +1,63 @@
+{
+ "title": "Bebek eşyası doğmadan alınmaz",
+ "baslik": [
+  "KAYNANA VS GELİN",
+  "Hamilelik hurafeleri"
+ ],
+ "caption": "Kaynana: “Bebek eşyası doğmadan alınmaz, nazar değer!” 🧿\nGelin: “Hastaneye bezle mi gideceğiz?” 😄\n\nGerçek şu: bebek eşyalarını önceden almak nazar getirmez. Hazırlıklı olmak güvenlidir. 🍼\n\nKaynanana gönder 👇",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#hamilelik",
+  "#komik",
+  "#karismasanolmaz"
+ ],
+ "satirlar": [
+  {
+   "kim": "kaynana",
+   "metin": "Kızım, bebek eşyası doğmadan alınmaz! Nazar değer!",
+   "duygu": "emin",
+   "ara": 0.2
+  },
+  {
+   "kim": "gelin",
+   "metin": "Anne, doğuma üç hafta var. Evde hiçbir şey yok.",
+   "duygu": "kararli",
+   "tepki": "supheci",
+   "ara": 0.45
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Olsun! Hazırlanan şey nazarlanır!",
+   "duygu": "sinirli",
+   "tepki": "sakin",
+   "ara": 0.4
+  },
+  {
+   "kim": "gelin",
+   "metin": "O zaman hastaneye bebeği neyle götüreceğiz?",
+   "duygu": "kurnaz",
+   "tepki": "saskin",
+   "tepki2": "mahcup",
+   "ara": 0.5
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Merak etme. Dolapta kocanın bebeklik battaniyesi duruyor.",
+   "duygu": "mahcup",
+   "tepki": "gulen",
+   "ara": 1.0
+  }
+ ],
+ "son_kart": {
+  "baslik": "GERÇEK ŞU",
+  "satirlar": [
+   "Önceden hazırlanmak",
+   "nazar getirmez."
+  ],
+  "alt": "Doğumdan önce hazır olmak iyidir.",
+  "cta": "KAYNANANA GÖNDER"
+ },
+ "sting_satir": 3,
+ "id": "004"
+}

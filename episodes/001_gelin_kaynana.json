@@ -1,7 +1,64 @@
 {
-  "id": "001",
-  "title": "Karnın sivri, erkek olacak!",
-  "tur": "konusma",
-  "caption": "Kaynana: “Karnın sivri çıkmış, bu çocuk kesin erkek!” 😄\nGelin: “Anne, doktor kız dedi.”\n\nGerçek şu: karnın şekli bebeğin cinsiyetini göstermez, bunu ultrasonda doktor söyler. 🩺\n\nSende de böyle bir kaynana var mı? Kaynanana gönder 👇",
-  "hashtags": ["#kaynana", "#gelin", "#hamilelik", "#komik", "#karismasanolmaz"]
+ "id": "001",
+ "title": "Karnın sivri, erkek olacak!",
+ "tur": "konusma",
+ "caption": "Kaynana: “Karnın sivri çıkmış, bu çocuk kesin erkek!” 😄\nGelin: “Anne, doktor kız dedi.”\n\nGerçek şu: karnın şekli bebeğin cinsiyetini göstermez, bunu ultrasonda doktor söyler. 🩺\n\nSende de böyle bir kaynana var mı? Kaynanana gönder 👇",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#hamilelik",
+  "#komik",
+  "#karismasanolmaz"
+ ],
+ "baslik": [
+  "KAYNANA VS GELİN",
+  "Hamilelik hurafeleri"
+ ],
+ "satirlar": [
+  {
+   "kim": "kaynana",
+   "metin": "Kızım, karnın sivri çıkmış! Bu çocuk kesin erkek!",
+   "duygu": "emin",
+   "ara": 0.2
+  },
+  {
+   "kim": "gelin",
+   "metin": "Anne, doktor ultrasonda kız dedi.",
+   "duygu": "kararli",
+   "tepki": "supheci",
+   "ara": 0.45
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Doktor ne anlar! Ben altı çocuk doğurdum!",
+   "duygu": "sinirli",
+   "tepki": "sakin",
+   "ara": 0.4
+  },
+  {
+   "kim": "gelin",
+   "metin": "Peki kaç tanesini karnına bakarak bildiniz?",
+   "duygu": "kurnaz",
+   "tepki": "saskin",
+   "tepki2": "mahcup",
+   "ara": 0.5
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Şey... Çay soğumuş, yenileyeyim ben.",
+   "duygu": "mahcup",
+   "tepki": "gulen",
+   "ara": 1.0
+  }
+ ],
+ "son_kart": {
+  "baslik": "GERÇEK ŞU",
+  "satirlar": [
+   "Karnın şekli cinsiyeti",
+   "göstermez."
+  ],
+  "alt": "Bunu ultrasonda doktor söyler.",
+  "cta": "KAYNANANA GÖNDER"
+ },
+ "sting_satir": 3
 }

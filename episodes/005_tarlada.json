@@ -1,0 +1,63 @@
+{
+ "title": "Ben hamileyken tarlada çalışırdım",
+ "baslik": [
+  "KAYNANA VS GELİN",
+  "Her evde bir tane vardır"
+ ],
+ "caption": "Kaynana: “Ben hamileyken dokuz ay tarlada çalıştım!” 🌾\nGelin: “Çayı şimdi kim demledi anne?” ☕\n\nHer evde bir “biz zamanında” kaynana vardır. Sende de var mı? Kaynanana gönder 👇",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#hamilelik",
+  "#komik",
+  "#karismasanolmaz"
+ ],
+ "satirlar": [
+  {
+   "kim": "kaynana",
+   "metin": "Biz hamileyken dokuz ay tarlada çalışırdık!",
+   "duygu": "emin",
+   "ara": 0.2
+  },
+  {
+   "kim": "gelin",
+   "metin": "Anne, ben sadece dinleniyorum.",
+   "duygu": "kararli",
+   "tepki": "supheci",
+   "ara": 0.45
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Biz dinlenmeyi bilmezdik! Çayı bile kendimiz demlerdik!",
+   "duygu": "sinirli",
+   "tepki": "sakin",
+   "ara": 0.4
+  },
+  {
+   "kim": "gelin",
+   "metin": "Şu an çayı kim demledi anne?",
+   "duygu": "kurnaz",
+   "tepki": "saskin",
+   "tepki2": "mahcup",
+   "ara": 0.5
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Sen demlerken ben sadece... gözetledim.",
+   "duygu": "mahcup",
+   "tepki": "gulen",
+   "ara": 1.0
+  }
+ ],
+ "son_kart": {
+  "baslik": "GERÇEK ŞU",
+  "satirlar": [
+   "Hamilelikte dinlenmek",
+   "çok önemlidir."
+  ],
+  "alt": "Doktorunun önerilerine uy.",
+  "cta": "KAYNANANA GÖNDER"
+ },
+ "sting_satir": 3,
+ "id": "005"
+}
