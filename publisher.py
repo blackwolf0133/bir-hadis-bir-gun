@@ -95,8 +95,8 @@ def _wait_container(host, container_id, token, timeout=900):
     raise PublishError(f"Video işleme zaman aşımı. Son durum: {last}")
 
 
-HESAP = os.environ.get("IG_USERNAME", "birhadis.birgun").strip().lstrip("@").lower()
-VARSAYILAN_KIMLIK = os.environ.get("IG_KIMLIK", "17841461086053318")   # @birhadis.birgun Instagram kimliği
+HESAP = os.environ.get("IG_USERNAME", "karismasanolmaz").strip().lstrip("@").lower()
+VARSAYILAN_KIMLIK = os.environ.get("IG_KIMLIK", "17841461086053318")   # eski kimlik; asıl hesap kullanıcı adıyla doğrulanır
 
 
 def _kullanici_adi(uid, token, mode):
@@ -106,7 +106,7 @@ def _kullanici_adi(uid, token, mode):
 
 def resolve_user_id(token, mode):
     """Paylaşılacak Instagram hesabının kimliği. Aynı anahtar başka kanallara da erişebildiği için
-    hesap HER ZAMAN kullanıcı adıyla (IG_USERNAME, varsayılan birhadis.birgun) doğrulanır; eşleşmezse paylaşım yapılmaz."""
+    hesap HER ZAMAN kullanıcı adıyla (IG_USERNAME, varsayılan karismasanolmaz) doğrulanır; eşleşmezse paylaşım yapılmaz."""
     uid = os.environ.get("IG_USER_ID", "").strip() or VARSAYILAN_KIMLIK
     if uid:
         ad = _kullanici_adi(uid, token, mode)
