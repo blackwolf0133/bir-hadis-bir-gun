@@ -1,0 +1,259 @@
+{
+ "words": [
+  {
+   "word": "Kızım,",
+   "start": 0.25,
+   "end": 1.11,
+   "line": "L1",
+   "kim": "kaynana"
+  },
+  {
+   "word": "karnın",
+   "start": 1.49,
+   "end": 1.89,
+   "line": "L1",
+   "kim": "kaynana"
+  },
+  {
+   "word": "sivri",
+   "start": 1.89,
+   "end": 2.39,
+   "line": "L1",
+   "kim": "kaynana"
+  },
+  {
+   "word": "çıkmış!",
+   "start": 2.39,
+   "end": 2.91,
+   "line": "L1",
+   "kim": "kaynana"
+  },
+  {
+   "word": "Bu",
+   "start": 3.29,
+   "end": 3.59,
+   "line": "L1",
+   "kim": "kaynana"
+  },
+  {
+   "word": "çocuk",
+   "start": 3.59,
+   "end": 3.83,
+   "line": "L1",
+   "kim": "kaynana"
+  },
+  {
+   "word": "kesin",
+   "start": 3.83,
+   "end": 4.43,
+   "line": "L1",
+   "kim": "kaynana"
+  },
+  {
+   "word": "erkek!",
+   "start": 4.43,
+   "end": 4.77,
+   "line": "L1",
+   "kim": "kaynana"
+  },
+  {
+   "word": "Anne,",
+   "start": 5.394,
+   "end": 5.774,
+   "line": "L2",
+   "kim": "gelin"
+  },
+  {
+   "word": "doktor",
+   "start": 6.094,
+   "end": 6.634,
+   "line": "L2",
+   "kim": "gelin"
+  },
+  {
+   "word": "ultrasonda",
+   "start": 6.634,
+   "end": 7.254,
+   "line": "L2",
+   "kim": "gelin"
+  },
+  {
+   "word": "kız",
+   "start": 7.254,
+   "end": 7.534,
+   "line": "L2",
+   "kim": "gelin"
+  },
+  {
+   "word": "dedi.",
+   "start": 7.534,
+   "end": 7.794,
+   "line": "L2",
+   "kim": "gelin"
+  },
+  {
+   "word": "Doktor",
+   "start": 8.427,
+   "end": 8.827,
+   "line": "L3",
+   "kim": "kaynana"
+  },
+  {
+   "word": "ne",
+   "start": 8.827,
+   "end": 9.027,
+   "line": "L3",
+   "kim": "kaynana"
+  },
+  {
+   "word": "anlar!",
+   "start": 9.027,
+   "end": 9.447,
+   "line": "L3",
+   "kim": "kaynana"
+  },
+  {
+   "word": "Ben",
+   "start": 9.747,
+   "end": 9.907,
+   "line": "L3",
+   "kim": "kaynana"
+  },
+  {
+   "word": "altı",
+   "start": 9.907,
+   "end": 10.427,
+   "line": "L3",
+   "kim": "kaynana"
+  },
+  {
+   "word": "çocuk",
+   "start": 10.427,
+   "end": 10.627,
+   "line": "L3",
+   "kim": "kaynana"
+  },
+  {
+   "word": "doğurdum!",
+   "start": 10.627,
+   "end": 11.187,
+   "line": "L3",
+   "kim": "kaynana"
+  },
+  {
+   "word": "Peki",
+   "start": 11.759,
+   "end": 12.019,
+   "line": "L4",
+   "kim": "gelin"
+  },
+  {
+   "word": "kaç",
+   "start": 12.019,
+   "end": 12.519,
+   "line": "L4",
+   "kim": "gelin"
+  },
+  {
+   "word": "tanesini",
+   "start": 12.519,
+   "end": 13.179,
+   "line": "L4",
+   "kim": "gelin"
+  },
+  {
+   "word": "karnına",
+   "start": 13.179,
+   "end": 13.579,
+   "line": "L4",
+   "kim": "gelin"
+  },
+  {
+   "word": "bakarak",
+   "start": 13.579,
+   "end": 14.019,
+   "line": "L4",
+   "kim": "gelin"
+  },
+  {
+   "word": "bildiniz?",
+   "start": 14.019,
+   "end": 14.439,
+   "line": "L4",
+   "kim": "gelin"
+  },
+  {
+   "word": "Şey...",
+   "start": 15.633,
+   "end": 15.973,
+   "line": "L5",
+   "kim": "kaynana"
+  },
+  {
+   "word": "Çay",
+   "start": 16.413,
+   "end": 16.913,
+   "line": "L5",
+   "kim": "kaynana"
+  },
+  {
+   "word": "soğumuş,",
+   "start": 16.913,
+   "end": 17.493,
+   "line": "L5",
+   "kim": "kaynana"
+  },
+  {
+   "word": "yenileyeyim",
+   "start": 17.493,
+   "end": 18.233,
+   "line": "L5",
+   "kim": "kaynana"
+  },
+  {
+   "word": "ben.",
+   "start": 18.233,
+   "end": 18.393,
+   "line": "L5",
+   "kim": "kaynana"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L1",
+   "kim": "kaynana",
+   "start": 0.25,
+   "end": 4.944,
+   "text": "Kızım, karnın sivri çıkmış! Bu çocuk kesin erkek!"
+  },
+  {
+   "id": "L2",
+   "kim": "gelin",
+   "start": 5.394,
+   "end": 8.027,
+   "text": "Anne, doktor ultrasonda kız dedi."
+  },
+  {
+   "id": "L3",
+   "kim": "kaynana",
+   "start": 8.427,
+   "end": 11.259,
+   "text": "Doktor ne anlar! Ben altı çocuk doğurdum!"
+  },
+  {
+   "id": "L4",
+   "kim": "gelin",
+   "start": 11.759,
+   "end": 14.633,
+   "text": "Peki kaç tanesini karnına bakarak bildiniz?"
+  },
+  {
+   "id": "L5",
+   "kim": "kaynana",
+   "start": 15.633,
+   "end": 18.457,
+   "text": "Şey... Çay soğumuş, yenileyeyim ben."
+  }
+ ],
+ "dur": 18.857
+}
