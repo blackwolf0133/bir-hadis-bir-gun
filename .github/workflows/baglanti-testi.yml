@@ -18,6 +18,7 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_MODE: ${{ vars.IG_MODE }}
           IG_USERNAME: karismasanolmaz
+          IG_KIMLIK: "17841461086053318"
         run: |
           python -c "import os,publisher; t=os.environ['IG_ACCESS_TOKEN']; print('Anahtar türü:', publisher.detect_mode(t), '| uzunluk:', len(t))"
           python tools/teshis.py || true
