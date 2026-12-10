@@ -1,0 +1,63 @@
+{
+ "title": "Artık iki kişilik yiyeceksin",
+ "baslik": [
+  "KAYNANA VS GELİN",
+  "Hamilelik hurafeleri"
+ ],
+ "caption": "Kaynana: “Artık iki canlısın, iki tabak yiyeceksin!” 🍲\nGelin: “Anne, ikinci kişi daha limon kadar.”\n\nGerçek şu: hamilelikte iki kişilik yemek gerekmez; önemli olan dengeli beslenmek. Ne kadar kilo alman gerektiğini doktoruna sor. 🩺\n\nKaynanana gönder 👇",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#hamilelik",
+  "#komik",
+  "#karismasanolmaz"
+ ],
+ "satirlar": [
+  {
+   "kim": "kaynana",
+   "metin": "Artık iki canlısın! İki tabak yiyeceksin!",
+   "duygu": "emin",
+   "ara": 0.2
+  },
+  {
+   "kim": "gelin",
+   "metin": "Anne, iki kişilik yemeye gerek yok.",
+   "duygu": "sakin",
+   "tepki": "supheci",
+   "ara": 0.45
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Torunumu aç mı bırakacaksın sen?!",
+   "duygu": "kizgin",
+   "tepki": "sakin",
+   "ara": 0.4
+  },
+  {
+   "kim": "gelin",
+   "metin": "Torununuz limon kadar. Bir tabak mantı yer mi?",
+   "duygu": "kurnaz",
+   "tepki": "saskin",
+   "tepki2": "mahcup",
+   "ara": 0.5
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Yemezse... babaannesi onun yerine yer.",
+   "duygu": "mahcup",
+   "tepki": "gulen",
+   "ara": 1.0
+  }
+ ],
+ "son_kart": {
+  "baslik": "GERÇEK ŞU",
+  "satirlar": [
+   "İki kişilik porsiyon",
+   "yemek gerekmez."
+  ],
+  "alt": "Dengeli beslen, doktoruna danış.",
+  "cta": "KAYNANANA GÖNDER"
+ },
+ "sting_satir": 3,
+ "id": "006"
+}

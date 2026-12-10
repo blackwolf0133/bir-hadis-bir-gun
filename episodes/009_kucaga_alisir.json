@@ -1,0 +1,63 @@
+{
+ "title": "Kucağa alıştırma bu çocuğu",
+ "baslik": [
+  "KAYNANA VS GELİN",
+  "Gelin kaynana sohbetleri"
+ ],
+ "caption": "Kaynana: “Her ağladığında alma, kucağa alışır!” 🤱\nGelin: “Anne, o zaman siz niye bırakmıyorsunuz?”\n\nGerçek şu: yeni doğan bebeği kucağa almak onu şımartmaz. Temas, bebeğin sakinleşmesine ve güvende hissetmesine yardımcı olur. 💛\n\nKaynanana gönder 👇",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#bebek",
+  "#komik",
+  "#karismasanolmaz"
+ ],
+ "satirlar": [
+  {
+   "kim": "kaynana",
+   "metin": "Her ağlayınca alma! Kucağa alışır bu çocuk!",
+   "duygu": "emin",
+   "ara": 0.2
+  },
+  {
+   "kim": "gelin",
+   "metin": "Anne, minicik bebek kucakla şımarmaz.",
+   "duygu": "sakin",
+   "tepki": "supheci",
+   "ara": 0.45
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Sonra kolum koptu diye bana gelme!",
+   "duygu": "sinirli",
+   "tepki": "sakin",
+   "ara": 0.4
+  },
+  {
+   "kim": "gelin",
+   "metin": "Üç saattir kucağınızdan inmeyen kimin torunu?",
+   "duygu": "kurnaz",
+   "tepki": "saskin",
+   "tepki2": "mahcup",
+   "ara": 0.5
+  },
+  {
+   "kim": "kaynana",
+   "metin": "O alışmadı kızım... Ben alıştım.",
+   "duygu": "mahcup",
+   "tepki": "gulen",
+   "ara": 1.0
+  }
+ ],
+ "son_kart": {
+  "baslik": "GERÇEK ŞU",
+  "satirlar": [
+   "Kucağa almak yeni doğanı",
+   "şımartmaz."
+  ],
+  "alt": "Temas bebeği sakinleştirir.",
+  "cta": "KAYNANANA GÖNDER"
+ },
+ "sting_satir": 3,
+ "id": "009"
+}

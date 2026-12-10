@@ -1,0 +1,63 @@
+{
+ "title": "Kırkı çıkmadan evden çıkılmaz",
+ "baslik": [
+  "KAYNANA VS GELİN",
+  "Loğusa hurafeleri"
+ ],
+ "caption": "Kaynana: “Kırk gün dolmadan kapıdan dışarı adım atılmaz!” 🚪\nGelin: “Anne, bebeğin doktor kontrolü ne olacak?”\n\nGerçek şu: anne ve bebek iyiyse kırk gün eve kapanmak gerekmez. Kalabalıktan ve hasta kişilerden uzak durmak ise önemli. Emin değilsen doktoruna danış. 🩺\n\nKaynanana gönder 👇",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#loğusa",
+  "#komik",
+  "#karismasanolmaz"
+ ],
+ "satirlar": [
+  {
+   "kim": "kaynana",
+   "metin": "Kırkın çıkmadan eşikten adım atmayacaksın!",
+   "duygu": "emin",
+   "ara": 0.2
+  },
+  {
+   "kim": "gelin",
+   "metin": "Anne, biraz temiz hava ikimize de iyi gelir.",
+   "duygu": "sakin",
+   "tepki": "supheci",
+   "ara": 0.45
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Kırk basar diyorum! Beni dinleyen yok!",
+   "duygu": "sinirli",
+   "tepki": "sakin",
+   "ara": 0.4
+  },
+  {
+   "kim": "gelin",
+   "metin": "Doktor kontrolüne bebeği pencereden mi göstereyim?",
+   "duygu": "kurnaz",
+   "tepki": "saskin",
+   "tepki2": "mahcup",
+   "ara": 0.5
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Kontrol sayılmaz... Dönüşte pazara da uğrarız.",
+   "duygu": "mahcup",
+   "tepki": "gulen",
+   "ara": 1.0
+  }
+ ],
+ "son_kart": {
+  "baslik": "GERÇEK ŞU",
+  "satirlar": [
+   "Kırk gün eve kapanmak",
+   "şart değildir."
+  ],
+  "alt": "Kalabalık ve hastadan uzak dur.",
+  "cta": "KAYNANANA GÖNDER"
+ },
+ "sting_satir": 3,
+ "id": "007"
+}

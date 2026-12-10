@@ -1,0 +1,63 @@
+{
+ "title": "Ayva ye, bebek gamzeli olsun",
+ "baslik": [
+  "KAYNANA VS GELİN",
+  "Hamilelik hurafeleri"
+ ],
+ "caption": "Kaynana: “Bol bol ayva ye, bebek gamzeli olsun!” 🍐\nGelin: “Anne, siz hamileyken hiç ayva yemediniz mi?”\n\nGerçek şu: ayva yemek bebekte gamze yapmaz; gamze annenin yediğine bağlı değildir. 😊\n\nKaynanana gönder 👇",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#hamilelik",
+  "#komik",
+  "#karismasanolmaz"
+ ],
+ "satirlar": [
+  {
+   "kim": "kaynana",
+   "metin": "Ayva ye kızım, bebek gamzeli olsun!",
+   "duygu": "emin",
+   "ara": 0.2
+  },
+  {
+   "kim": "gelin",
+   "metin": "Anne, gamze ayvayla olmuyor.",
+   "duygu": "sakin",
+   "tepki": "supheci",
+   "ara": 0.45
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Her şeye bir itirazın var! Ye şu ayvayı!",
+   "duygu": "kizgin",
+   "tepki": "sakin",
+   "ara": 0.4
+  },
+  {
+   "kim": "gelin",
+   "metin": "Oğlunuzu beklerken hiç mi yemediniz? Gamzesi yok.",
+   "duygu": "kurnaz",
+   "tepki": "saskin",
+   "tepki2": "mahcup",
+   "ara": 0.5
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Yedim... Onunki herhalde dizine çıktı.",
+   "duygu": "mahcup",
+   "tepki": "gulen",
+   "ara": 1.0
+  }
+ ],
+ "son_kart": {
+  "baslik": "GERÇEK ŞU",
+  "satirlar": [
+   "Ayva yemek bebekte",
+   "gamze yapmaz."
+  ],
+  "alt": "Gamze, yediğine bağlı değildir.",
+  "cta": "KAYNANANA GÖNDER"
+ },
+ "sting_satir": 3,
+ "id": "010"
+}

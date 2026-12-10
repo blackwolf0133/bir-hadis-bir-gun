@@ -1,0 +1,63 @@
+{
+ "title": "Bu çocuk susamıştır, su ver",
+ "baslik": [
+  "KAYNANA VS GELİN",
+  "Her evde bir tane vardır"
+ ],
+ "caption": "Kaynana: “Hava sıcak, bu çocuk susamıştır, su ver!” 💧\nGelin: “Anne, sütün büyük kısmı zaten su.”\n\nGerçek şu: anne sütü alan bebeğe ilk 6 ayda ayrıca su vermek gerekmez. Sıcakta daha sık emzir; endişen varsa doktoruna danış. 🍼\n\nKaynanana gönder 👇",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#bebek",
+  "#komik",
+  "#karismasanolmaz"
+ ],
+ "satirlar": [
+  {
+   "kim": "kaynana",
+   "metin": "Bu sıcakta çocuk susamıştır! Hemen su ver!",
+   "duygu": "emin",
+   "ara": 0.2
+  },
+  {
+   "kim": "gelin",
+   "metin": "Anne, altı aya kadar anne sütü yetiyor.",
+   "duygu": "kararli",
+   "tepki": "supheci",
+   "ara": 0.45
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Süt başka, su başka! Yazık sabiye!",
+   "duygu": "sinirli",
+   "tepki": "sakin",
+   "ara": 0.4
+  },
+  {
+   "kim": "gelin",
+   "metin": "Sütün büyük kısmı zaten su, biliyor muydunuz?",
+   "duygu": "kurnaz",
+   "tepki": "saskin",
+   "tepki2": "mahcup",
+   "ara": 0.5
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Biliyordum tabii... Bu bardağı kendime getirdim.",
+   "duygu": "mahcup",
+   "tepki": "gulen",
+   "ara": 1.0
+  }
+ ],
+ "son_kart": {
+  "baslik": "GERÇEK ŞU",
+  "satirlar": [
+   "İlk 6 ay anne sütü alan",
+   "bebeğe ek su gerekmez."
+  ],
+  "alt": "Sıcakta daha sık emzir.",
+  "cta": "KAYNANANA GÖNDER"
+ },
+ "sting_satir": 3,
+ "id": "008"
+}
