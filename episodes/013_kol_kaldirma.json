@@ -1,0 +1,63 @@
+{
+ "title": "Kolunu kaldırma, kordon dolanır",
+ "baslik": [
+  "KAYNANA VS GELİN",
+  "Hamilelik hurafeleri"
+ ],
+ "caption": "Kaynana: “Kolunu yukarı kaldırma, kordon bebeğin boynuna dolanır!” 🙆‍♀️\nGelin: “Perdeyi siz mi asacaksınız o zaman?”\n\nGerçek şu: kollarını kaldırman kordonun bebeğe dolanmasına yol açmaz. Yine de hamileyken sandalye tepesine çıkma. 🩺\n\nKaynanana gönder 👇",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#hamilelik",
+  "#komik",
+  "#karismasanolmaz"
+ ],
+ "satirlar": [
+  {
+   "kim": "kaynana",
+   "metin": "İndir o kolunu! Kordon bebeğin boynuna dolanır!",
+   "duygu": "emin",
+   "ara": 0.2
+  },
+  {
+   "kim": "gelin",
+   "metin": "Anne, kordonun kolumla bir ilgisi yok.",
+   "duygu": "kararli",
+   "tepki": "supheci",
+   "ara": 0.45
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Ben ne diyorsam o! Kol aşağıda duracak!",
+   "duygu": "sinirli",
+   "tepki": "sakin",
+   "ara": 0.4
+  },
+  {
+   "kim": "gelin",
+   "metin": "Tamam. Bayram temizliğinde camları kim silecek?",
+   "duygu": "kurnaz",
+   "tepki": "saskin",
+   "tepki2": "mahcup",
+   "ara": 0.5
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Şey... Azıcık kaldırabilirsin, dirseğe kadar.",
+   "duygu": "mahcup",
+   "tepki": "gulen",
+   "ara": 1.0
+  }
+ ],
+ "son_kart": {
+  "baslik": "GERÇEK ŞU",
+  "satirlar": [
+   "Kol kaldırmak kordonu",
+   "dolamaz."
+  ],
+  "alt": "Yine de yüksek yere tırmanma.",
+  "cta": "KAYNANANA GÖNDER"
+ },
+ "sting_satir": 3,
+ "id": "013"
+}

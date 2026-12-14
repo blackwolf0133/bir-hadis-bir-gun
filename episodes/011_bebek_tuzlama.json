@@ -1,0 +1,63 @@
+{
+ "title": "Bebek tuzlanmazsa ter kokar",
+ "baslik": [
+  "KAYNANA VS GELİN",
+  "Bebek hurafeleri"
+ ],
+ "caption": "Kaynana: “Bu bebeği tuzlamazsak büyüyünce ter kokar!” 🧂\nGelin: “Anne, bebek bu, turşu değil!”\n\nGerçek şu: bebeği tuzlamak ter kokusunu önlemez, cildine zarar verir ve tehlikelidir. 🩺\n\nKaynanana gönder 👇",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#bebek",
+  "#komik",
+  "#karismasanolmaz"
+ ],
+ "satirlar": [
+  {
+   "kim": "kaynana",
+   "metin": "Bebeği tuzlayalım, yoksa büyüyünce ter kokar!",
+   "duygu": "emin",
+   "ara": 0.2
+  },
+  {
+   "kim": "gelin",
+   "metin": "Anne, tuz bebeğin cildine zarar verir.",
+   "duygu": "kararli",
+   "tepki": "supheci",
+   "ara": 0.45
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Bizimkilerin hepsini tuzladım ben!",
+   "duygu": "sinirli",
+   "tepki": "sakin",
+   "ara": 0.4
+  },
+  {
+   "kim": "gelin",
+   "metin": "O zaman oğlunuzun çorapları neden öyle kokuyor?",
+   "duygu": "kurnaz",
+   "tepki": "saskin",
+   "tepki2": "mahcup",
+   "ara": 0.5
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Demek ki... çoraplarını tuzlamayı unutmuşum.",
+   "duygu": "mahcup",
+   "tepki": "gulen",
+   "ara": 1.0
+  }
+ ],
+ "son_kart": {
+  "baslik": "GERÇEK ŞU",
+  "satirlar": [
+   "Bebeği tuzlamak",
+   "tehlikelidir."
+  ],
+  "alt": "Ter kokusunu da önlemez.",
+  "cta": "KAYNANANA GÖNDER"
+ },
+ "sting_satir": 3,
+ "id": "011"
+}

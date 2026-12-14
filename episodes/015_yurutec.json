@@ -1,0 +1,63 @@
+{
+ "title": "Yürüteç al, çabuk yürüsün",
+ "baslik": [
+  "KAYNANA VS GELİN",
+  "Bebek hurafeleri"
+ ],
+ "caption": "Kaynana: “Yürüteç alalım, çocuk bir an önce yürüsün!” 🛞\nGelin: “Anne, yürüteç yürümeyi öğretmiyor.”\n\nGerçek şu: yürüteç bebeği erken yürütmez; düşme ve kaza riski yüzünden önerilmez. 🩺\n\nKaynanana gönder 👇",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#bebek",
+  "#komik",
+  "#karismasanolmaz"
+ ],
+ "satirlar": [
+  {
+   "kim": "kaynana",
+   "metin": "Yürüteç alalım, torunum hemen yürüsün!",
+   "duygu": "emin",
+   "ara": 0.2
+  },
+  {
+   "kim": "gelin",
+   "metin": "Anne, yürüteç kazalara yol açabiliyor.",
+   "duygu": "kararli",
+   "tepki": "supheci",
+   "ara": 0.45
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Komşunun torunu dokuz aylıkken koşuyor!",
+   "duygu": "sinirli",
+   "tepki": "sakin",
+   "ara": 0.4
+  },
+  {
+   "kim": "gelin",
+   "metin": "Koşunca arkasından siz mi yetişeceksiniz?",
+   "duygu": "kurnaz",
+   "tepki": "saskin",
+   "tepki2": "mahcup",
+   "ara": 0.5
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Yok kızım... Dizlerim var. Otursun biraz daha.",
+   "duygu": "mahcup",
+   "tepki": "gulen",
+   "ara": 1.0
+  }
+ ],
+ "son_kart": {
+  "baslik": "GERÇEK ŞU",
+  "satirlar": [
+   "Yürüteç erken yürütmez,",
+   "kaza riski taşır."
+  ],
+  "alt": "Güvenli zeminde serbest bırak.",
+  "cta": "KAYNANANA GÖNDER"
+ },
+ "sting_satir": 3,
+ "id": "015"
+}

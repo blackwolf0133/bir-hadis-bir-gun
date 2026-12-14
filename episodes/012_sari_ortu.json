@@ -1,0 +1,63 @@
+{
+ "title": "Sarı tülbent ört, sarılık geçsin",
+ "baslik": [
+  "KAYNANA VS GELİN",
+  "Bebek hurafeleri"
+ ],
+ "caption": "Kaynana: “Üstüne sarı tülbent örtelim, sarılık geçer!” 💛\nGelin: “Anne, biz doktora gidiyoruz.”\n\nGerçek şu: sarı örtü ya da sarı kıyafet yenidoğan sarılığını geçirmez. Bebeğin sararmışsa doktora göster. 🩺\n\nKaynanana gönder 👇",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#bebek",
+  "#komik",
+  "#karismasanolmaz"
+ ],
+ "satirlar": [
+  {
+   "kim": "kaynana",
+   "metin": "Sarı tülbent örtelim, sarılık hemen geçer!",
+   "duygu": "emin",
+   "ara": 0.2
+  },
+  {
+   "kim": "gelin",
+   "metin": "Anne, sarılığa doktorun bakması lazım.",
+   "duygu": "kararli",
+   "tepki": "supheci",
+   "ara": 0.45
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Doktordan önce tülbent vardı kızım!",
+   "duygu": "sinirli",
+   "tepki": "sakin",
+   "ara": 0.4
+  },
+  {
+   "kim": "gelin",
+   "metin": "Kırmızı tülbent örtsek çocuk kızarır mı peki?",
+   "duygu": "kurnaz",
+   "tepki": "saskin",
+   "tepki2": "mahcup",
+   "ara": 0.5
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Onu denemedik... Ben ceketimi alıp geliyorum.",
+   "duygu": "mahcup",
+   "tepki": "gulen",
+   "ara": 1.0
+  }
+ ],
+ "son_kart": {
+  "baslik": "GERÇEK ŞU",
+  "satirlar": [
+   "Sarı örtü sarılığı",
+   "geçirmez."
+  ],
+  "alt": "Bebek sarardıysa doktora git.",
+  "cta": "KAYNANANA GÖNDER"
+ },
+ "sting_satir": 3,
+ "id": "012"
+}

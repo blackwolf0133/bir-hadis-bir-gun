@@ -1,0 +1,63 @@
+{
+ "title": "Sıkı kundakla, bacakları düz olsun",
+ "baslik": [
+  "KAYNANA VS GELİN",
+  "Bebek hurafeleri"
+ ],
+ "caption": "Kaynana: “Sıkı sıkı kundakla, yoksa bacakları eğri olur!” 👶\nGelin: “Anne, bacaklar rahat hareket etmeli.”\n\nGerçek şu: bacakları sıkan kundak bacakları düzeltmez, kalça çıkığı riskini artırır. 🩺\n\nKaynanana gönder 👇",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#bebek",
+  "#komik",
+  "#karismasanolmaz"
+ ],
+ "satirlar": [
+  {
+   "kim": "kaynana",
+   "metin": "Sıkı kundakla şunu! Yoksa bacakları eğri olur!",
+   "duygu": "emin",
+   "ara": 0.2
+  },
+  {
+   "kim": "gelin",
+   "metin": "Anne, sıkı kundak kalçasına zarar verebilir.",
+   "duygu": "kararli",
+   "tepki": "supheci",
+   "ara": 0.45
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Kocanı ben kundakladım, ok gibi oldu!",
+   "duygu": "sinirli",
+   "tepki": "sakin",
+   "ara": 0.4
+  },
+  {
+   "kim": "gelin",
+   "metin": "Halı sahada topu neden hep bacak arasından yiyor?",
+   "duygu": "kurnaz",
+   "tepki": "saskin",
+   "tepki2": "mahcup",
+   "ara": 0.5
+  },
+  {
+   "kim": "kaynana",
+   "metin": "O kundaktan değil... Kaleciliği babasına çekmiş.",
+   "duygu": "mahcup",
+   "tepki": "gulen",
+   "ara": 1.0
+  }
+ ],
+ "son_kart": {
+  "baslik": "GERÇEK ŞU",
+  "satirlar": [
+   "Sıkı kundak kalça çıkığı",
+   "riskini artırır."
+  ],
+  "alt": "Bacaklar rahat hareket etmeli.",
+  "cta": "KAYNANANA GÖNDER"
+ },
+ "sting_satir": 3,
+ "id": "014"
+}
