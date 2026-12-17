@@ -1,0 +1,63 @@
+{
+ "title": "Ateşi dişten, merak etme",
+ "baslik": [
+  "KAYNANA VS GELİN",
+  "Bebek hurafeleri"
+ ],
+ "caption": "Kaynana: “Telaş yapma, o ateş dişten!” 🦷\nGelin: “Anne, daha iki aylık. Hangi diş?”\n\nGerçek şu: diş çıkarmak yüksek ateş yapmaz. 38 derece ve üzeri ateşte doktora başvur; bebek 3 aydan küçükse hiç bekleme. 🩺\n\nKaynanana gönder 👇",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#bebek",
+  "#komik",
+  "#karismasanolmaz"
+ ],
+ "satirlar": [
+  {
+   "kim": "kaynana",
+   "metin": "Ateşi var diye telaş yapma, dişten o ateş!",
+   "duygu": "emin",
+   "ara": 0.2
+  },
+  {
+   "kim": "gelin",
+   "metin": "Anne, diş çıkarmak yüksek ateş yapmaz.",
+   "duygu": "sakin",
+   "tepki": "supheci",
+   "ara": 0.45
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Ben kaç diş gördüm! Bana mı öğreteceksin!",
+   "duygu": "sinirli",
+   "tepki": "sakin",
+   "ara": 0.4
+  },
+  {
+   "kim": "gelin",
+   "metin": "Daha iki aylık. Hangi dişten bahsediyoruz?",
+   "duygu": "kurnaz",
+   "tepki": "saskin",
+   "tepki2": "mahcup",
+   "ara": 0.5
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Yirmilik olabilir... Bu çocuk erken gelişiyor.",
+   "duygu": "mahcup",
+   "tepki": "gulen",
+   "ara": 1.0
+  }
+ ],
+ "son_kart": {
+  "baslik": "GERÇEK ŞU",
+  "satirlar": [
+   "Diş çıkarmak yüksek ateş",
+   "yapmaz."
+  ],
+  "alt": "38 ve üstü ateşte doktora git.",
+  "cta": "KAYNANANA GÖNDER"
+ },
+ "sting_satir": 3,
+ "id": "017"
+}

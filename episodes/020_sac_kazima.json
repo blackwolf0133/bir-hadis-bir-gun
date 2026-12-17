@@ -1,0 +1,63 @@
+{
+ "title": "Saçını kazı, gür çıksın",
+ "baslik": [
+  "KAYNANA VS GELİN",
+  "Bebek hurafeleri"
+ ],
+ "caption": "Kaynana: “Kazıyalım şu saçları, gür çıksın!” 💈\nGelin: “Kayınbabam yıllardır kazıtıyor, saçı hani?”\n\nGerçek şu: saçı kazımak daha gür ya da kalın çıkmasını sağlamaz. Saç yapısını büyük ölçüde genler belirler. 🩺\n\nKaynanana gönder 👇",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#bebek",
+  "#komik",
+  "#karismasanolmaz"
+ ],
+ "satirlar": [
+  {
+   "kim": "kaynana",
+   "metin": "Kazıyalım şu saçları, torunumunki gür çıksın!",
+   "duygu": "emin",
+   "ara": 0.2
+  },
+  {
+   "kim": "gelin",
+   "metin": "Anne, kazımak saçı gürleştirmez.",
+   "duygu": "sakin",
+   "tepki": "supheci",
+   "ara": 0.45
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Bunu herkes bilir! Jilet vurdukça gürleşir!",
+   "duygu": "sinirli",
+   "tepki": "sakin",
+   "ara": 0.4
+  },
+  {
+   "kim": "gelin",
+   "metin": "Kayınbabam yıllardır kazıtıyor, saçı hani?",
+   "duygu": "kurnaz",
+   "tepki": "saskin",
+   "tepki2": "mahcup",
+   "ara": 0.5
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Onunki de gür çıkacak... Az sabredeceksin.",
+   "duygu": "mahcup",
+   "tepki": "gulen",
+   "ara": 1.0
+  }
+ ],
+ "son_kart": {
+  "baslik": "GERÇEK ŞU",
+  "satirlar": [
+   "Saçı kazımak daha gür",
+   "çıkmasını sağlamaz."
+  ],
+  "alt": "Saç yapısını genler belirler.",
+  "cta": "KAYNANANA GÖNDER"
+ },
+ "sting_satir": 3,
+ "id": "020"
+}

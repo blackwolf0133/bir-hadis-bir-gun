@@ -1,0 +1,63 @@
+{
+ "title": "Aynaya bakan bebek geç konuşur",
+ "baslik": [
+  "KAYNANA VS GELİN",
+  "Bebek hurafeleri"
+ ],
+ "caption": "Kaynana: “Çocuğa ayna gösterme, geç konuşur!” 🪞\nGelin: “Siz günde on kez bakıyorsunuz, hiç susmadınız.”\n\nGerçek şu: aynaya bakmak konuşmayı geciktirmez. Gelişimiyle ilgili endişen varsa doktoruna danış. 🩺\n\nKaynanana gönder 👇",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#bebek",
+  "#komik",
+  "#karismasanolmaz"
+ ],
+ "satirlar": [
+  {
+   "kim": "kaynana",
+   "metin": "Çocuğa ayna gösterme! Sonra geç konuşur!",
+   "duygu": "emin",
+   "ara": 0.2
+  },
+  {
+   "kim": "gelin",
+   "metin": "Anne, aynanın konuşmayla bir ilgisi yok.",
+   "duygu": "sakin",
+   "tepki": "supheci",
+   "ara": 0.45
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Teyzemin torunu baktı, iki yaşına kadar sustu!",
+   "duygu": "sinirli",
+   "tepki": "sakin",
+   "ara": 0.4
+  },
+  {
+   "kim": "gelin",
+   "metin": "Siz günde on kez bakıyorsunuz, hiç susmadınız.",
+   "duygu": "kurnaz",
+   "tepki": "saskin",
+   "tepki2": "mahcup",
+   "ara": 0.5
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Ben... aynayla da sohbet ediyorum, ondandır.",
+   "duygu": "mahcup",
+   "tepki": "gulen",
+   "ara": 1.0
+  }
+ ],
+ "son_kart": {
+  "baslik": "GERÇEK ŞU",
+  "satirlar": [
+   "Aynaya bakmak konuşmayı",
+   "geciktirmez."
+  ],
+  "alt": "Gecikme varsa doktora danış.",
+  "cta": "KAYNANANA GÖNDER"
+ },
+ "sting_satir": 3,
+ "id": "019"
+}

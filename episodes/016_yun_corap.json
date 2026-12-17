@@ -1,0 +1,63 @@
+{
+ "title": "Çorapsız gezme, bebek gaz yapar",
+ "baslik": [
+  "KAYNANA VS GELİN",
+  "Loğusa hurafeleri"
+ ],
+ "caption": "Kaynana: “Ayağın üşürse bebek gaz yapar!” 🧦\nGelin: “Oğlunuz bebekken hiç mi gaz sancısı çekmedi?”\n\nGerçek şu: annenin ayağının üşümesi bebekte gaz yapmaz. Çorabı kendi rahatın için giy. 🩺\n\nKaynanana gönder 👇",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#bebek",
+  "#komik",
+  "#karismasanolmaz"
+ ],
+ "satirlar": [
+  {
+   "kim": "kaynana",
+   "metin": "Çorapsız gezme! Ayağın üşürse bebek gaz yapar!",
+   "duygu": "emin",
+   "ara": 0.2
+  },
+  {
+   "kim": "gelin",
+   "metin": "Anne, ayağım bebeğin karnına bağlı değil.",
+   "duygu": "sakin",
+   "tepki": "supheci",
+   "ara": 0.45
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Biz yazın bile yün çorapla emzirirdik!",
+   "duygu": "sinirli",
+   "tepki": "sakin",
+   "ara": 0.4
+  },
+  {
+   "kim": "gelin",
+   "metin": "Peki oğlunuz bebekken hiç mi gaz sancısı çekmedi?",
+   "duygu": "kurnaz",
+   "tepki": "saskin",
+   "tepki2": "mahcup",
+   "ara": 0.5
+  },
+  {
+   "kim": "kaynana",
+   "metin": "Üç ay hiç susmadı... Demek çorabı inceymiş.",
+   "duygu": "mahcup",
+   "tepki": "gulen",
+   "ara": 1.0
+  }
+ ],
+ "son_kart": {
+  "baslik": "GERÇEK ŞU",
+  "satirlar": [
+   "Annenin ayağı üşüyünce",
+   "bebek gaz yapmaz."
+  ],
+  "alt": "Rahatın için yine de giyebilirsin.",
+  "cta": "KAYNANANA GÖNDER"
+ },
+ "sting_satir": 3,
+ "id": "016"
+}
